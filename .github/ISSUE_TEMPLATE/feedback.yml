@@ -1,0 +1,42 @@
+name: Feedback
+description: Report an error, suggest an improvement, or ask a question about the Options Trading Playbook training data
+labels: ["feedback"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Feedback Type
+      options:
+        - Bug (something is broken or incorrect)
+        - Suggestion (improvement idea)
+        - Question (need help using the data)
+        - Content Error (wrong information in a chapter/section)
+    validations:
+      required: true
+
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter / Section
+      description: Which part of the playbook does this relate to?
+      placeholder: e.g., Chapter 12: CFLY Adjustments, Part III
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Tell me what's wrong, what you'd change, or what you need help with
+      placeholder: Be as specific as possible...
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional Context
+      description: Any extra details, screenshots, or examples
+      placeholder: Optional — anything else that might help
+    validations:
+      required: false

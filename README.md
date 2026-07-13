@@ -51,6 +51,10 @@ The training data covers all 6 parts of the playbook:
 5. **Meta-Patterns** — 15 master patterns from real trade data across market regimes
 6. **Risk Framework** — Portfolio architecture, risk management rules
 
+## Feedback
+
+Found an error or have a suggestion? Open an issue at [github.com/amitkak/options-playbook-training/issues](https://github.com/amitkak/options-playbook-training/issues) or email me at **amitkak@outlook.com**.
+
 ## Contact
 
 If you have trouble accessing or using this file, reach out:
