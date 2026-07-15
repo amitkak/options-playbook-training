@@ -1,16 +1,16 @@
-# Options Trading Playbook — AI Training Data
+# Trained by Trades — AI Training Data
 
-JSONL training corpus for the **Options Trading Playbook** by Amit Kak.
+JSONL training corpus for **Trained by Trades: The AI-Powered Framework for Managing Options** by Amit Kak.
 
 ## What Is This?
 
-This file contains 174 structured training records extracted from the *Options Trading Playbook: How to Train AI to Help Manage Your Trades*. Each record is formatted as a `system` / `user` / `assistant` triple, ready for fine-tuning LLMs on options trading decision rules.
+This file contains 189 structured training records extracted from *Trained by Trades*. Each record is formatted as a `system` / `user` / `assistant` triple, ready for fine-tuning LLMs on options trading decision rules.
 
 ## How to Use
 
 ### Fine-tune your own AI trading assistant
 
-Each line in `playbook_training.jsonl` is a JSON object:
+Each line in `trained_by_trades_training.jsonl` is a JSON object:
 
 ```json
 {
@@ -22,34 +22,36 @@ Each line in `playbook_training.jsonl` is a JSON object:
 
 Use this with any LLM fine-tuning pipeline:
 
-- **OpenAI**: `openai api fine_tuning.create --training_file playbook_training.jsonl --model gpt-4o-mini`
-- **Anthropic**: Use the JSONL as a training dataset for Claude fine-tuning
+- **OpenAI**: Upload the file and run `POST /v1/fine_tuning.jobs` with `model: gpt-4o-mini`
+- **Anthropic**: Use as training dataset for Claude fine-tuning
 - **Open-source**: Compatible with LLaMA-Factory, Axolotl, or any HuggingFace trainer
 
-### Build a RAG assistant
+### Build a Claude Project or Custom GPT
 
-Load the JSONL as a vector knowledge base. Each record maps to a specific playbook chapter and section, making it ideal for retrieval-augmented generation.
+1. Create a new Claude Project or ChatGPT Custom GPT
+2. Upload `trained_by_trades_training.jsonl` as knowledge
+3. Set instructions: *"Answer options trading questions using the uploaded playbook. Reference specific patterns, position types, and adjustment rules. Use IF/THEN decision format."*
 
 ## File Details
 
 | Field | Value |
 |-------|-------|
-| File | `playbook_training.jsonl` |
-| Records | 174 |
-| Size | ~157 KB |
+| File | `trained_by_trades_training.jsonl` |
+| Records | 189 |
+| Size | ~175 KB |
 | Format | JSONL (one JSON object per line) |
-| Source | Options Trading Playbook, 1st Edition (2026) |
+| Source | Trained by Trades, 1st Edition (2026) |
 
 ## Coverage
 
-The training data covers all 6 parts of the playbook:
+The training data covers all parts of the playbook:
 
-1. **The Foundation** — Greeks, position basics, portfolio architecture
-2. **The Options Calculus Notation** — Structure codes, equations, state machines
-3. **Core Structures** — LC, LCV, CFLY, CBWB, PFLY, PBWB, Iron Condors, Ratio Spreads
-4. **The Adjustment Engine** — All morph rules, time-driven and directional adjustments
-5. **Meta-Patterns** — 15 master patterns from real trade data across market regimes
-6. **Risk Framework** — Portfolio architecture, risk management rules
+1. **The Foundation** — Greeks, position types, decision framework
+2. **Trade Entry** — Bullish, bearish, neutral, and volatility structures
+3. **Adjustment Playbook** — Rolling, converting, adding risk, credit collection
+4. **Market Condition Playbooks** — Bull, bear, sideways, high-vol regimes
+5. **Strategy Design Patterns** — 15 master patterns from real trade data
+6. **Position-Specific Rules** — Entry, adjustment, and exit for all 17 position types
 
 ## Feedback
 
@@ -63,8 +65,8 @@ If you have trouble accessing or using this file, reach out:
 
 ## License
 
-This training data is derived from the *Options Trading Playbook* by Amit Kak. Please do not redistribute without permission. For personal use in training your own AI assistant, you're welcome to use it.
+This training data is derived from *Trained by Trades* by Amit Kak. Please do not redistribute without permission. For personal use in training your own AI assistant, you're welcome to use it.
 
 ---
 
-*Part of the Options Trading Playbook project. [Buy the book on Amazon](https://www.amazon.com/dp/B0XXXXXXXX).*
+*Part of the Trained by Trades project. [Buy the book on Amazon](https://www.amazon.com/dp/B0XXXXXXXX).*
